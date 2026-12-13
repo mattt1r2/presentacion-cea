@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="es-CL" data-theme="grafito">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Distribuidora CEA. Fabricamos detergentes en polvo y gel y distribuimos productos de limpieza para el hogar y el auto. Venta al detalle y por mayor.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#171c18">
+  <script>document.documentElement.dataset.concepto = new URLSearchParams(location.search).get("diseno") === "pulso" ? "pulso" : "brisa"</script>
+  <title>Distribuidora CEA · Fabricación propia</title>
+  <link rel="icon" href="assets/logo.webp" type="image/webp">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="shop-base.css">
+  <link rel="stylesheet" href="sections.css">
+  <link rel="stylesheet" href="commerce.css">
+  <link rel="stylesheet" href="grafito.css">
+  <link rel="stylesheet" href="mercado.css">
+  <link rel="stylesheet" href="estante.css">
+  <link rel="stylesheet" href="ficha-mercado.css">
+  <link rel="stylesheet" href="cart-feedback.css">
+  <link rel="stylesheet" href="correo-pedido.css">
+  <link rel="stylesheet" href="bocetos/diseno.css">
+  <link rel="stylesheet" href="bocetos/tienda.css">
+  <script src="catalog.js" defer></script>
+  <script src="promotion-pricing.js" defer></script>
+  <script src="cart-feedback.js" defer></script>
+  <script src="correo-pedido.js" defer></script>
+  <script src="bocetos/portadas.js" defer></script>
+  <script src="storefront.js" defer></script>
+  <script src="promotions.js" defer></script>
+  <script src="bocetos/compra.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icon-library" width="0" height="0"><defs>
+<symbol id="icon-ShoppingBag" viewBox="0 0 24 24"><path d="M16 10a4 4 0 0 1-8 0"/><path d="M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/></symbol>
+<symbol id="icon-Boxes" viewBox="0 0 24 24"><path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z"/><path d="m7 16.5-4.74-2.85"/><path d="m7 16.5 5-3"/><path d="M7 16.5v5.17"/><path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z"/><path d="m17 16.5-5-3"/><path d="m17 16.5 4.74-2.85"/><path d="M17 16.5v5.17"/><path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z"/><path d="M12 8 7.26 5.15"/><path d="m12 8 4.74-2.85"/><path d="M12 13.5V8"/></symbol>
+<symbol id="icon-Search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+<symbol id="icon-ArrowRight" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+<symbol id="icon-ArrowUpRight" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+<symbol id="icon-Package" viewBox="0 0 24 24"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></symbol>
+<symbol id="icon-Menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+<symbol id="icon-X" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+<symbol id="icon-Plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+<symbol id="icon-Shirt" viewBox="0 0 24 24"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></symbol>
+<symbol id="icon-CookingPot" viewBox="0 0 24 24"><path d="M2 12h20"/><path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"/><path d="m4 8 16-4"/><path d="m8.86 6.78-.45-1.81a2 2 0 0 1 1.45-2.43l1.94-.48a2 2 0 0 1 2.43 1.46l.45 1.8"/></symbol>
+<symbol id="icon-SprayCan" viewBox="0 0 24 24"><path d="M3 3h.01"/><path d="M7 5h.01"/><path d="M11 7h.01"/><path d="M3 7h.01"/><path d="M7 9h.01"/><path d="M3 11h.01"/><rect width="4" height="4" x="15" y="5"/><path d="m19 9 2 2v10c0 .6-.4 1-1 1h-6c-.6 0-1-.4-1-1V11l2-2"/><path d="m13 14 8-2"/><path d="m13 19 8-2"/></symbol>
+<symbol id="icon-Disc3" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M6 12c0-1.7.7-3.2 1.8-4.2"/><circle cx="12" cy="12" r="2"/><path d="M18 12c0 1.7-.7 3.2-1.8 4.2"/></symbol>
+<symbol id="icon-CarFront" viewBox="0 0 24 24"><path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8"/><path d="M7 14h.01"/><path d="M17 14h.01"/><rect width="18" height="8" x="3" y="10" rx="2"/><path d="M5 18v2"/><path d="M19 18v2"/></symbol>
+<symbol id="icon-Armchair" viewBox="0 0 24 24"><path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3"/><path d="M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z"/><path d="M5 18v2"/><path d="M19 18v2"/></symbol>
+<symbol id="icon-Mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></symbol>
+<symbol id="icon-Check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="icon-ChevronRight" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+<symbol id="icon-Store" viewBox="0 0 24 24"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></symbol>
+<symbol id="icon-Truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+<symbol id="icon-Waves" viewBox="0 0 24 24"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></symbol>
+<symbol id="icon-Tag" viewBox="0 0 24 24"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></symbol>
+<symbol id="icon-Minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="icon-ShoppingCart" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></symbol>
+<symbol id="icon-ArrowDown" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+<symbol id="icon-Leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+</defs></svg>
+  <a class="skip-link" href="#store-main">Saltar al contenido</a>
+  <div class="store cea-site" data-view="home" data-theme="grafito">
+<header class="site-header">
+      <div class="cabecera ancho">
+        <a class="marca" href="#inicio" data-action="home" aria-label="Distribuidora CEA, inicio">
+          <img src="assets/logo.webp" alt="" width="60" height="60">
+          <span>Distribuidora <b>CEA</b></span>
+        </a>
+        <nav id="principal" aria-label="Principal">
+          <a href="#inicio" data-action="home" data-nav="inicio" aria-current="page">Inicio</a>
+          <a href="#tienda" data-action="catalog" data-line="todos" data-nav="tienda">Tienda</a>
+          <a href="#promociones" data-action="section" data-section="promociones" data-nav="promociones">Promociones</a>
+          <a href="#empresa" data-action="section" data-section="empresa" data-nav="empresa">Empresa</a>
+          <a href="#contacto" data-action="section" data-section="contacto" data-nav="contacto">Contacto</a>
+        </nav>
+        <div class="acciones">
+          <button type="button" class="buscar" aria-label="Buscar en la tienda" data-buscar><svg class="icon" aria-hidden="true"><use href="#icon-Search"/></svg></button>
+          <a class="ir" href="#tienda" data-action="catalog" data-line="todos"><svg class="icon" aria-hidden="true"><use href="#icon-ShoppingBag"/></svg> Ir a la tienda</a>
+          <a href="#carrito" class="site-cart" data-action="cart" aria-haspopup="dialog" aria-controls="cart-drawer" aria-expanded="false" hidden><svg class="icon" aria-hidden="true"><use href="#icon-ShoppingCart"/></svg> Carrito <span data-count>0</span></a>
+          <button type="button" class="menu" aria-expanded="false" aria-label="Menú" aria-controls="principal"><svg class="icon" aria-hidden="true"><use href="#icon-Menu"/></svg><svg class="icon" aria-hidden="true"><use href="#icon-X"/></svg></button>
+        </div>
+      </div>
+    </header>
+    <main id="store-main" tabindex="-1">
+      <template id="brisa">
+        <section class="home-hero patio" aria-labelledby="titulo-brisa">
+          <div class="cielo"><img src="bocetos/brisa.webp" alt="Detergente en gel Matic de CEA junto a las toallas recién lavadas" width="1921" height="819" fetchpriority="high"></div>
+          <div class="ancho relato">
+            <div>
+              <h1 tabindex="-1" id="titulo-brisa">Directo de<br>nuestra <span>fábrica<svg viewBox="0 0 300 27" preserveAspectRatio="none" aria-hidden="true"><path d="M3 21C52 6 192 -3 290 7L299 13 280 14 290 17C207 10 87 14 8 26L16 23Z"/></svg></span></h1>
+              <p>Detergente en gel, detergente en polvo y limpiapisos para tu hogar o negocio.</p>
+              <div class="accesos" aria-label="Comprar en la tienda">
+                <button type="button" data-compra="minorista"><svg class="icon" aria-hidden="true"><use href="#icon-ShoppingBag"/></svg> Al detalle <svg class="icon" aria-hidden="true"><use href="#icon-ArrowRight"/></svg></button>
+                <button type="button" data-compra="mayorista"><svg class="icon" aria-hidden="true"><use href="#icon-Boxes"/></svg> Por mayor <svg class="icon" aria-hidden="true"><use href="#icon-ArrowRight"/></svg></button>
+              </div>
+            </div>
+          </div>
+          <a class="etiqueta" aria-label="Ver detergente en gel Matic de 5 litros" data-action="product" data-id="detergente" href="#producto/detergente-liquido-matic">
+            <span>Gel Matic · 5 L<b data-valor-gel></b></span><i aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#icon-Plus"/></svg></i>
+          </a>
+          <svg class="orilla" aria-hidden="true" viewBox="0 0 1440 75" preserveAspectRatio="none">
+            <path d="M0 2 C345 119 851 -6 1440 42V76H0Z"/>
+          </svg>
+        </section>
+      </template>
+      <template id="pulso">
+        <section class="home-hero afiche" data-familia="detergente" aria-labelledby="titulo-pulso">
+          <div class="escena ancho">
+            <svg class="letras" viewBox="0 0 1200 435" preserveAspectRatio="none" aria-hidden="true">
+              <text x="600" y="419" text-anchor="middle" textLength="1190" lengthAdjust="spacingAndGlyphs">MATIC</text>
+            </svg>
+            <div class="objeto"></div>
+            <div class="ficha" aria-live="polite">
+              <p>Fabricación propia</p>
+              <h1 id="titulo-pulso" tabindex="-1"></h1>
+              <a data-detalle href="#tienda" data-action="product">Ver formatos <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"/></svg></a>
+            </div>
+            <div class="tarifas">
+              <p data-presentacion></p>
+              <button type="button" data-cantidad="1"><span>Al detalle<small></small></span><b></b><svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"/></svg></button>
+              <button type="button" data-cantidad="12"><span>Por mayor<small></small></span><b></b><svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"/></svg></button>
+            </div>
+          </div>
+          <div class="franja">
+            <div class="ancho seleccion" role="group" aria-label="Productos de fabricación propia">
+              <button type="button" data-familia="detergente" aria-pressed="true"><img alt="" src="bocetos/gel.webp">Gel Matic</button>
+              <button type="button" data-familia="polvo" aria-pressed="false"><img alt="" src="bocetos/polvo.webp">En polvo</button>
+              <button type="button" data-familia="pisos" aria-pressed="false"><img alt="" src="bocetos/pisos.webp">Limpiapisos</button>
+              <a href="#tienda" data-line="todos" data-action="catalog">Ver catálogo <svg class="icon" aria-hidden="true"><use href="#icon-ArrowRight"/></svg></a>
+            </div>
+          </div>
+        </section>
+      </template>
+      <section class="home-use tareas" id="por-uso" aria-labelledby="home-use-title" hidden>
+        <div class="ancho">
+          <div class="fila-usos">
+            <h2 id="home-use-title">¿Qué vas<br> a limpiar?</h2>
+            <div data-home-use-options role="group" aria-label="Elegir qué vas a limpiar"></div>
+          </div>
+          <div class="use-result" aria-live="polite" aria-atomic="true"></div>
+        </div>
+      </section>
+      <section class="coleccion ancho" aria-labelledby="titulo-coleccion">
+        <div class="cab-seccion">
+          <h2 id="titulo-coleccion">Fabricación propia</h2>
+          <a href="#tienda" data-line="todos" data-action="catalog">Ver toda la tienda <svg class="icon" aria-hidden="true"><use href="#icon-ArrowRight"/></svg></a>
+        </div>
+        <div class="linea-cea"></div>
+      </section>
+      <section class="home-promotions" id="promociones" aria-labelledby="promotions-title" aria-roledescription="carrusel">
+        <div class="shell promotions-shell">
+          <div class="promotions-heading">
+            <h2 id="promotions-title">Promociones</h2>
+            <a href="#tienda" data-action="catalog" data-line="promociones">Ver ofertas en tienda <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="promotions-stage">
+            <div class="promotions-frame">
+              <a class="promotion-slide is-active" href="#producto/detergente-liquido-matic/pack" data-action="product" data-id="detergente" data-format="2">
+                <img src="assets/cea-promocion-1.webp" width="1141" height="1250" loading="lazy" decoding="async" alt="Aviso CEA. Pack de 4 bidones de detergente en gel de 5 litros cada uno por $10.000.">
+              </a>
+              <a class="promotion-slide" href="#producto/detergente-en-polvo-25-kg" data-action="product" data-id="polvo" hidden>
+                <img src="assets/cea-promocion-2.webp" width="1250" height="833" loading="lazy" decoding="async" alt="Aviso CEA. Detergente en polvo de 25 kilos por $32.000.">
+              </a>
+              <a class="promotion-slide" href="#tienda" data-action="catalog" data-line="promociones" hidden>
+                <img src="assets/cea-promocion-3.webp" width="833" height="1250" loading="lazy" decoding="async" alt="Aviso CEA. Desde 12 unidades: detergente en gel de 5 litros a $1.500 c/u, limpiapisos de 5 litros a $1.290 c/u, limpiatapiz de 1 litro a $1.200 c/u y detergente en polvo de 25 kilos a $27.500 c/u.">
+              </a>
+              <a class="promotion-slide" href="#producto/detergente-en-polvo-25-kg" data-action="product" data-id="polvo" hidden>
+                <img src="assets/cea-promocion-4.webp" width="1250" height="1250" loading="lazy" decoding="async" alt="Aviso CEA. Saco de detergente en polvo de 25 kilos: a partir de 6 unidades, $29.500 cada uno; de 12 unidades, $27.500 cada uno; de 30 unidades, $25.000 cada uno.">
+              </a>
+            </div>
+            <div class="promotions-indicator" aria-hidden="true">
+              <span class="promotions-position">1 / 4</span>
+              <span class="promotions-progress"><span class="is-current"></span><span></span><span></span><span></span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="origen" id="empresa" aria-labelledby="titulo-empresa">
+        <div class="ancho">
+          <figure><img src="assets/cea-matic-aqua.webp" loading="lazy" width="1672" height="941" alt="Las variedades de detergente en gel de CEA"></figure>
+          <div>
+            <h2 id="titulo-empresa">Una fábrica familiar</h2>
+            <p>Desde 2018 fabricamos nuestros propios productos de limpieza. Empezamos en Talca para que las familias y quienes emprenden pudieran comprar directo a CEA.</p>
+            <p>Hoy elaboramos detergente en gel, detergente en polvo y limpiapisos. También distribuimos productos para la cocina, la ropa y el auto.</p>
+            <div id="lineas">
+              <a href="#tienda" data-action="catalog" data-line="hogar">Hogar <svg class="icon" aria-hidden="true"><use href="#icon-ArrowRight"/></svg></a>
+              <a href="#tienda" data-action="catalog" data-line="automotriz">Automotriz <svg class="icon" aria-hidden="true"><use href="#icon-ArrowRight"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="granel" class="granel ancho" aria-labelledby="titulo-granel">
+        <h2 id="titulo-granel">Detergente a granel</h2>
+        <div>
+          <p>Cuéntanos cuántos litros necesitas para tu negocio y te orientamos sobre los formatos disponibles.</p>
+          <a href="mailto:contacto@distribuidoracea.cl?subject=Consulta%20por%20detergente%20a%20granel">Consultar por correo <svg class="icon" aria-hidden="true"><use href="#icon-Mail"/></svg></a>
+        </div>
+      </section>
+      <section class="cea-newsletter" id="boletin" aria-labelledby="boletin-title">
+        <div class="shell newsletter-layout">
+          <div>
+            <h2 id="boletin-title">Las ofertas, por correo</h2>
+            <p>Entérate cuando publiquemos un pack de detergente o una nueva oferta por mayor.</p>
+          </div>
+          <div class="newsletter-panel">
+            <!-- Para activar las altas reales, poner en este enlace el href HTTPS del formulario público del boletín de CEA. -->
+            <a class="primary" data-newsletter-signup hidden>Suscribirme a las ofertas</a>
+            <form id="newsletter-preview-form" hidden>
+              <label for="newsletter-email">Correo electrónico</label>
+              <div class="newsletter-fields">
+                <input id="newsletter-email" type="email" placeholder="nombre@ejemplo.cl" required aria-describedby="newsletter-note" autocomplete="off">
+                <button class="primary" type="submit">Probar el boletín</button>
+              </div>
+              <p id="newsletter-note">Vista previa. Usa un correo de ejemplo. Esta prueba no guarda direcciones ni envía correos.</p>
+            </form>
+            <article class="newsletter-sample" data-newsletter-sample aria-labelledby="newsletter-subject" hidden>
+              <p>Correo de ejemplo</p>
+              <h3 id="newsletter-subject" tabindex="-1"></h3>
+              <p data-newsletter-offer></p>
+              <a data-newsletter-product>Ver el pack en la tienda</a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="cierre">
+        <a href="#tienda" data-action="catalog" data-line="todos" class="ancho">Compra directo a CEA <svg class="icon" aria-hidden="true"><use href="#icon-ArrowUpRight"/></svg></a>
+      </section>
+    </main>
+    <footer class="site-footer" id="contacto">
+      <div class="shell">
+        <div class="footer-main">
+          <div class="footer-identity">
+            <a class="site-brand" href="#inicio" data-action="home">
+              <img src="assets/logo.webp" alt="" width="48" height="48">
+              <span>Distribuidora <strong>CEA</strong></span>
+            </a>
+            <p>Fabricamos detergentes y distribuimos productos de limpieza.</p>
+          </div>
+          <nav aria-label="Enlaces del pie de página">
+            <h2>Empresa y tienda</h2>
+            <a href="#empresa" data-action="section" data-section="empresa">Nuestra empresa</a>
+            <a href="#tienda" data-action="catalog" data-line="todos">Tienda</a>
+            <a href="#granel" data-action="section" data-section="granel">Venta a granel</a>
+            <a href="#boletin" data-action="section" data-section="boletin">Boletín de ofertas</a>
+          </nav>
+          <div class="footer-contact">
+            <h2 data-section-heading>Contacto</h2>
+            <a href="mailto:contacto@distribuidoracea.cl">contacto@distribuidoracea.cl</a>
+            <a href="https://www.instagram.com/distribuidoracea.cl/" target="_blank" rel="noopener">Instagram <svg aria-hidden="true" class="icon"><use href="#icon-ArrowUpRight"/></svg></a>
+            <p>Talca, Región del Maule</p>
+          </div>
+          <div class="footer-payment">
+            <h2>Pago de prueba</h2>
+            <strong class="footer-webpay">Webpay <span>Plus</span></strong>
+            <p>Transbank</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <small>© 2026 Distribuidora CEA</small>
+          <a data-alternativa></a>
+          <a class="servimat-credit" href="https://www.instagram.com/servimat._/" target="_blank" rel="noopener"><span>Diseñado por</span><img src="assets/servimat.webp" alt="" width="22" height="22"><strong>SERVIMAT™</strong><svg aria-hidden="true" class="icon"><use href="#icon-ArrowUpRight"/></svg></a>
+        </div>
+      </div>
+    </footer>
+    <dialog id="cart-drawer" class="cart-drawer" aria-labelledby="cart-drawer-title">
+      <div class="cart-drawer-head">
+        <h2 id="cart-drawer-title">Tu carrito</h2>
+        <button type="button" class="cart-drawer-close" data-action="close-cart" aria-label="Ocultar carrito">×</button>
+      </div>
+      <div class="cart-drawer-body" data-cart-body></div>
+      <div class="cart-drawer-summary" data-cart-summary></div>
+    </dialog>
+    <dialog class="quick-dialog" aria-labelledby="quick-buy-title"></dialog>
+    <div class="cart-toast" hidden>
+      <span class="cart-toast-mark" aria-hidden="true">✓</span>
+      <span data-toast-label></span>
+      <a href="#carrito" data-action="cart">Ver carrito <span aria-hidden="true">↗</span></a>
+      <button type="button" data-action="dismiss-toast" aria-label="Cerrar aviso">×</button>
+    </div>
+    <div class="sr-only" role="status" data-live></div>
+  </div>
+</body>
+</html>

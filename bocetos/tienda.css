@@ -1,0 +1,196 @@
+/* Componentes compartidos del catálogo. */
+[data-concepto] .shop-screen.shop-market {
+  --market-paper:var(--field);
+  --market-ink:var(--cover);
+  --market-rule:var(--edge);
+  background:var(--field);
+}
+[data-concepto] .market-mast {padding-block:clamp(16px,2vw,40px)}
+[data-concepto] .market-mast h1 {letter-spacing:-.035em}
+[data-concepto] .market-minimum {color:var(--soft-ink);font-size:clamp(14px,1.18vw,19px)}
+[data-concepto] .market-search {border-radius:var(--radius);border-color:#97aabb}
+[data-concepto] .market-search input {font-size:16px}
+[data-concepto] .market-nav button {font-size:clamp(15px,1.25vw,21px)}
+[data-concepto] .market-nav button:is(:hover,[aria-pressed=true]) {color:var(--cover);border-color:#76a91a}
+[data-concepto] .market-features {--factory-paper:var(--cover);--factory-dark:#eaf4fc;--envase:url("polvo.webp");overflow:hidden;border-radius:var(--radius)}
+[data-concepto] .market-features[data-family=pisos] {--envase:url("pisos.webp");--factory-dark:#eff6dc}
+[data-concepto] .market-features[data-family=detergente] {--envase:url("gel.webp");--factory-dark:#ddf1f9}
+[data-concepto] .shop-market .market-photo-stage {clip-path:none;background:var(--envase) center / auto 86% no-repeat;filter:drop-shadow(2px 7px 6px #10303f25)}
+[data-concepto] .market-photo-stage>* {opacity:0}
+[data-concepto] .factory-bar {padding:0 0 0 clamp(14px,2vw,34px);border-bottom:1px solid #13385529}
+[data-concepto] .factory-bar h2 {letter-spacing:-.02em}
+[data-concepto] .factory-families {border:0}
+[data-concepto] .factory-families button {color:inherit;border-left:1px solid #13385529;font-weight:650}
+[data-concepto] .factory-families button:hover {background:#ffffff6b}
+[data-concepto] .factory-families button[aria-pressed=true] {color:var(--night);background:var(--lime)}
+[data-concepto] .factory-intro h3 {font-size:clamp(27px,3vw,54px);font-weight:735;line-height:1.03;letter-spacing:-.035em;color:var(--factory-paper)}
+[data-concepto] .factory-intro p,[data-concepto] .factory-price small,[data-concepto] .factory-options legend {color:inherit}
+[data-concepto] .factory-options button {background:transparent;color:inherit;border:1px solid #38597d70;border-radius:var(--radius);font-size:clamp(14px,1.02vw,20px);min-width:0}
+[data-concepto] .factory-options button:hover {border-color:var(--cover)}
+[data-concepto] .factory-options button[aria-pressed=true] {background:var(--cover);border-color:transparent;color:var(--field)}
+[data-concepto] .factory-price strong {letter-spacing:-.025em}
+[data-concepto] .factory-order {border-color:#22456830}
+[data-concepto] .factory-buy-button {background:var(--lime);color:var(--night);border-radius:var(--radius)}
+[data-concepto=brisa] .market-features button:focus-visible {outline-color:#165ab4}
+[data-concepto] .market-catalog-head {gap:12px 18px}
+[data-concepto] .market-result-title h2 {font-size:clamp(28px,3vw,50px);letter-spacing:-.035em}
+[data-concepto] .market-controls :is(button,select) {border-color:#a5b4bd;background:var(--field);border-radius:var(--radius)}
+[data-concepto] .market-controls button:is(:hover,[aria-expanded=true]) {background:var(--surface)}
+[data-concepto] .shop-market .products .product {--shelf-photo:#f1f5f7}
+[data-concepto] .products .product .product-picture {border:none;border-radius:var(--radius);aspect-ratio:1.15}
+[data-concepto] .products .product .product-picture.envase img {position:absolute;inset:0;padding:0;clip-path:none;translate:none;width:85%;max-width:none;height:82%;margin:auto;object-fit:contain;filter:drop-shadow(3px 9px 7px #172c411e)}
+[data-concepto] .products .product-picture[data-photo=producto-573] {--shelf-photo:#e2f3fd}
+[data-concepto] .products .product-picture[data-photo=producto-565] {--shelf-photo:#f0f6da}
+[data-concepto] .products .product-picture[data-photo=promo-polvo] {--shelf-photo:#f4f1e9}
+[data-concepto] .products .product-copy h3 {min-height:0;color:var(--cover);letter-spacing:-.022em;font-weight:700}
+[data-concepto] .products .shelf-price-context {color:var(--soft-ink)}
+[data-concepto] .products .shelf-pricing p {color:var(--cover);letter-spacing:-.02em}
+.valor {display:flex;align-items:baseline;flex-wrap:wrap;justify-content:space-between;font-size:clamp(14px,1.08vw,20px);gap:1px 5px;font-weight:500;line-height:1.25;margin-top:7px;color:var(--cover)}
+.valor b {font-size:1.2em;font-weight:700;letter-spacing:-.015em;font-variant-numeric:tabular-nums}
+.valor+.valor {border-top:1px solid var(--edge);padding-top:7px}
+[data-preferencia=mayorista] [data-nivel=mayorista] b,[data-preferencia=minorista] [data-nivel=minorista] b {background:#dcf695;padding:2px 5px}
+[data-concepto] .shop-market .products .product .quick-add {color:var(--cover);background:var(--lime);border:0;border-radius:var(--radius);font-weight:700;transition:background .23s,color .23s}
+[data-concepto] .products .quick-add span[data-add-icon] {border:0;font-size:23px;font-weight:500}
+[data-concepto] .shop-market .products .product .quick-add:is([data-added],:hover) {background:var(--cover);color:var(--field)}
+[data-concepto] .cea-site .product-detail {
+  --detail-photo:var(--surface);--detail-ink:var(--cover);--detail-muted:var(--soft-ink);
+  --detail-rule:var(--edge);--detail-action:var(--lime);
+}
+[data-concepto] .product-detail .detail-photo {border:0;border-radius:var(--radius)}
+[data-concepto] .product-detail .detail-intro .view-title {letter-spacing:-.034em;line-height:1.04}
+[data-concepto] .cea-site :is(.quick-dialog,.cart-drawer,.product-detail,.shop-view) .primary {background:var(--lime);color:var(--night);border:0;border-radius:var(--radius)}
+[data-concepto] .cea-site :is(.quick-dialog,.cart-drawer,.shop-view) h2 {letter-spacing:-.028em}
+[data-concepto] .shop-view .summary-total {color:var(--accent)}
+[data-concepto] .cea-site .cart-drawer-head {background:var(--cover);color:var(--field)}
+[data-concepto] .cart-drawer-head :is(h2,button) {color:inherit}
+[data-concepto] .cart-toast {background:var(--cover);color:white}
+[data-concepto] .product-detail .detail-photo img[src^="bocetos/"],
+[data-concepto] .quick-product-photo img[src^="bocetos/"] {object-fit:contain;max-height:clamp(200px,48vh,550px);height:90%;padding:12px;filter:drop-shadow(2px 10px 10px #1b375320);clip-path:none}
+
+@media(min-width:901px) {
+  [data-concepto=brisa] #factory-display {grid-template-columns:19% 1fr 46%;grid-template-rows:1fr;align-items:center;min-height:clamp(215px,15vw,270px)}
+  [data-concepto=brisa] .market-photo-stage {grid-area:1/1;align-self:stretch}
+  [data-concepto=brisa] .factory-intro {grid-area:1/2;padding:10px 12px 10px 0}
+  [data-concepto=brisa] .factory-buy {grid-area:1/3;padding:18px clamp(20px,2.5vw,48px) 18px 0;align-self:center}
+  [data-concepto=brisa] .factory-price span {display:inline}
+}
+[data-concepto=pulso] .market-mast h1,[data-concepto=pulso] .factory-intro h3,
+[data-concepto=pulso] .market-result-title h2 {font-family:Anton,sans-serif;letter-spacing:.002em;text-transform:uppercase;font-weight:400}
+[data-concepto=pulso] .market-features {--factory-dark:var(--night);--factory-paper:var(--milk);border-radius:0}
+[data-concepto=pulso] .market-features[data-family] {background:var(--night)}
+[data-concepto=pulso] .factory-bar,[data-concepto=pulso] .factory-bar button,[data-concepto=pulso] .factory-order {border-color:#ffffff35}
+[data-concepto=pulso] .factory-options button {border-color:#ffffff60}
+[data-concepto=pulso] .factory-options button[aria-pressed=true] {color:var(--night);background:var(--milk)}
+[data-concepto=pulso] .factory-intro p {color:#d8ded8}
+[data-concepto=pulso] .shop-market .products {display:block;border-top:1px solid var(--cover)}
+[data-concepto=pulso] .shop-market .products .product {display:grid;grid-template-columns:1fr auto;align-items:center;border-bottom:1px solid var(--edge);gap:4%;padding:16px 0;--shelf-photo:#edefe6}
+[data-concepto=pulso] .shop-market .product-link {display:flex;flex-direction:row;gap:3%;align-items:center}
+[data-concepto=pulso] .products .product .product-picture {width:clamp(95px,8.5vw,156px);aspect-ratio:1;flex:none}
+[data-concepto=pulso] .products .product .product-picture:not(.envase) img {padding:6px}
+[data-concepto=pulso] .shop-market .products .product-copy {padding:0;min-width:0;flex:1;display:grid;grid-template-columns:1.2fr 1fr;column-gap:5%;align-items:center}
+[data-concepto=pulso] .shop-market .products .product-copy h3 {min-height:0;font-size:clamp(18px,1.38vw,25px);line-height:1.15}
+[data-concepto=pulso] .shop-market .products .shelf-pricing {padding:0}
+[data-concepto=pulso] .shop-market .products .shelf-pricing p {justify-content:flex-end;font-size:20px}
+[data-concepto=pulso] .shelf-price-context {text-align:right}
+[data-concepto=pulso] .shop-market .products .quick-add {gap:3px;min-width:122px}
+[data-concepto=pulso] .shop-market .products .quick-add span[data-add-icon] {padding-inline-start:0;flex-basis:20px}
+@media(min-width:1100px) {
+  [data-concepto=pulso] .market-body:has(.market-features:not([hidden])) {display:grid;grid-template-columns:clamp(325px,26vw,430px) 1fr;gap:3.3%;align-items:start}
+  [data-concepto=pulso] .market-features {position:sticky;top:calc(var(--header-height) + 16px);margin-top:25px}
+  [data-concepto=pulso] .factory-bar {display:block;padding:0;text-align:center}
+  [data-concepto=pulso] .factory-bar h2 {padding:13px 0;border-bottom:1px solid #ffffff30;color:var(--lime)}
+  [data-concepto=pulso] .factory-families button {flex:1;min-height:44px;padding:6px}
+  [data-concepto=pulso] #factory-display {display:flex;flex-direction:column;min-height:0}
+  [data-concepto=pulso] .market-photo-stage {order:-1;height:clamp(160px,24vh,305px);background-color:#2b342d}
+  [data-concepto=pulso] .factory-intro,[data-concepto=pulso] .factory-buy {padding:18px 18px 0;width:100%;align-self:stretch}
+  [data-concepto=pulso] .factory-intro h3 {font-size:clamp(26px,2.15vw,36px);max-width:none}
+  [data-concepto=pulso] .factory-intro p {margin:5px 0 0;font-size:15px}
+  [data-concepto=pulso] .factory-buy {padding-bottom:20px}
+  [data-concepto=pulso] .factory-options button {padding:6px;flex:auto;font-size:14px}
+  [data-concepto=pulso] .factory-price strong {font-size:25px}
+  [data-concepto=pulso] .factory-price span {display:block}
+  [data-concepto=pulso] .factory-order {gap:10px}
+  [data-concepto=pulso] .catalog-zone {min-width:0;padding-top:24px}
+}
+@media(max-width:900px) {
+  [data-concepto] .factory-intro h3 {font-size:clamp(26px,4.3vw,38px)}
+  [data-concepto] .shop-market .market-photo-stage {background-size:auto 76%}
+  [data-concepto] .market-result-title h2 {font-size:29px}
+  [data-concepto] .market-result-title .catalog-count {font-size:14px}
+}
+@media(max-width:740px) {
+  [data-concepto] .market-features .factory-bar h2 {font-size:15px}
+  [data-concepto] .market-features .factory-families button {font-size:14px;padding-inline:8px;min-width:0}
+  [data-concepto] .market-features .factory-intro h3 {font-size:25px}
+  [data-concepto] .market-features .factory-options button {padding:4px 7px;font-size:13px}
+  [data-concepto] .factory-buy {padding-inline:12px;border-color:#8391a259}
+  [data-concepto] .market-features .factory-options>div {display:flex;flex-wrap:wrap}
+  [data-concepto] .factory-options button {flex:1 0 auto}
+  [data-concepto=brisa] .products .product-copy h3 {min-height:2.25em}
+  [data-concepto] .products .product-actions .quick-add {font-size:15px}
+  [data-concepto=pulso] .shop-market .products .product {grid-template-columns:1fr 50px;gap:14px}
+  [data-concepto=pulso] .shop-market .products .product-picture {width:23vw;max-width:105px;aspect-ratio:.8}
+  [data-concepto=pulso] .shop-market .products .product-copy {display:block}
+  [data-concepto=pulso] .shop-market .products .product-copy h3 {font-size:17px}
+  [data-concepto=pulso] .shop-market .products .shelf-price-context {text-align:left;font-size:13px}
+  [data-concepto=pulso] .shop-market .products .shelf-pricing p {justify-content:flex-start}
+  [data-concepto=pulso] .shop-market .products .quick-add {min-width:46px;padding:6px 10px;justify-content:center}
+  [data-concepto=pulso] .products .quick-add span[data-add-label] {display:none}
+  [data-concepto] .valor {font-size:13px}
+  [data-concepto] .valor b {font-size:15px}
+}
+@media(max-width:370px) {
+  [data-concepto] .factory-bar {padding-left:9px}
+  [data-concepto] .market-features .factory-options button {font-size:12px;padding-inline:4px}
+  [data-concepto] .market-features .factory-families button {padding-inline:6px}
+  [data-concepto] .factory-order {gap:7px}
+  [data-concepto] .factory-buy-button {min-width:96px;gap:8px;padding:8px 10px}
+}
+/* El carrito y el pago siguen la paleta de cada propuesta. */
+[data-concepto] .cea-site :is(.shop-view,.quick-dialog,.cart-drawer,.cart-toast) {
+  --commerce-ink:var(--cover);
+  --commerce-petrol:var(--cover);
+  --commerce-petrol-hover:var(--soft-ink);
+  --commerce-ivory:var(--field);
+  --commerce-cream:var(--field);
+  --commerce-paper:var(--field);
+  --commerce-rule:var(--edge);
+  --commerce-muted:var(--soft-ink);
+  --commerce-tint:var(--surface);
+  --commerce-tint-line:var(--edge);
+  --commerce-photo:var(--surface);
+  --commerce-action:var(--lime);
+  --commerce-action-hover:#afe03b;
+  --commerce-heading:var(--heading);
+}
+[data-concepto] .cea-site .quick-dialog-head {background:var(--cover)}
+[data-concepto] .cea-site .quick-dialog-head p {color:white}
+[data-concepto] .cea-site :is(.cart-drawer-close,.quick-dialog-close) {background:transparent;border-color:#ffffff65;color:white;font-size:22px}
+[data-concepto] .cea-site :is(.cart-drawer-close,.quick-dialog-close):hover {background:#ffffff30}
+[data-concepto] .cea-site :is(.cart-drawer,.shop-view) .primary:disabled {background:var(--edge);color:var(--soft-ink)}
+[data-concepto] .cea-site :is(.cart-drawer,.shop-view,.quick-dialog) .primary:enabled:hover {filter:brightness(.95)}
+[data-concepto] .cea-site .cart-drawer .cart-drawer-head h2 {font:700 26px/1.12 var(--heading);letter-spacing:-.02em}
+[data-concepto] .cea-site .site-footer {background:var(--cover)}
+[data-concepto=brisa] .cea-site .footer-main :is(a:not(.site-brand),p,h2) {color:#e9f4fa}
+[data-concepto=brisa] .cea-site :is(.footer-main,.footer-bottom,.footer-webpay,.servimat-credit) {border-color:#ffffff50}
+[data-concepto] .cea-site .product-detail .detail-photo:has(img[src^="bocetos/"]) {display:grid;place-items:center}
+@media(max-width:720px) {
+  [data-concepto] .cea-site .product-detail .detail-photo img[src^="bocetos/"] {height:clamp(204px,33svh,305px);padding:0}
+  [data-concepto=pulso] #factory-display {grid-template-columns:26% 1fr;grid-template-rows:auto auto;padding:10px 12px 16px 0}
+  [data-concepto=pulso] .market-features .market-photo-stage {grid-column:1;grid-row:1/3;min-height:0;background-size:80% auto;max-height:155px;align-self:center;width:100%;height:100%}
+  [data-concepto=pulso] .market-features .factory-intro {grid-area:1/2;padding:10px 0}
+  [data-concepto=pulso] .market-features .factory-intro h3 {max-width:none;font-size:clamp(19px,5vw,28px)}
+  [data-concepto=pulso] .market-features .factory-intro p {display:none}
+  [data-concepto=pulso] .market-features .factory-buy {grid-area:2/2;border:0;padding:0}
+  [data-concepto=pulso] .market-features .factory-options legend {position:absolute;clip-path:inset(50%);height:1px}
+  [data-concepto=pulso] .market-features .factory-options button {min-height:41px;font-size:13px;padding-inline:3px}
+  [data-concepto=pulso] .market-features .factory-options>div {gap:4px}
+  [data-concepto=pulso] .market-features .factory-buy-button {min-width:83px;padding:7px 9px;gap:6px;font-size:14px}
+  [data-concepto=pulso] .market-features .factory-price strong {font-size:23px}
+  [data-concepto=pulso] .market-features .factory-price :is(span,small) {font-size:13px}
+  [data-concepto=pulso] .market-features .factory-price small {min-height:2.7em}
+  [data-concepto=pulso] .market-features .factory-order {align-items:start}
+}
+@media(min-width:520px) and (max-width:720px) {
+  [data-concepto=pulso] .market-features .market-photo-stage {background-size:auto 90%}
+}

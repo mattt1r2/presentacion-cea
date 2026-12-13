@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Compara Brisa y Pulso, dos propuestas navegables para Distribuidora CEA. Prueba el catálogo, los descuentos por cantidad y el carrito.">
+  <meta property="og:title" content="Distribuidora CEA · Dos propuestas de diseño">
+  <meta property="og:description" content="Explora las tiendas Brisa y Pulso desde el celular o el computador y simula una compra.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mattt1r2.github.io/presentacion-cea/propuestas/">
+  <meta property="og:image" content="https://mattt1r2.github.io/presentacion-cea/propuestas/tiendas.png">
+  <meta property="og:image:alt" content="Vista de las tiendas Brisa y Pulso de Distribuidora CEA">
+  <title>Distribuidora CEA · Dos propuestas de diseño</title>
+  <link rel="icon" href="../assets/logo.webp">
+  <style>
+    @font-face{font-family:Rethink;src:url("../bocetos/tipo/rethink-sans-latin.woff2") format("woff2");font-weight:400 800;font-display:swap}
+    *{box-sizing:border-box}
+    body{font:500 16px/1.4 Rethink,Arial,sans-serif;background:#f6f7f0;color:#141a17;margin:0 auto;width:min(92%,1620px);padding-block:24px 32px}
+    a{color:inherit;text-decoration:none}
+    header,footer,.bar,.toggles,.caption,.link,.brand{display:flex;align-items:center;justify-content:space-between}
+    header{border-bottom:1px solid #c4cabe;padding-bottom:18px;font-size:15px}
+    .brand{font-weight:725;font-size:21px;letter-spacing:-.03em;gap:11px}
+    .brand img{width:49px;height:49px}
+    h1,h2,p{margin:0}
+    .bar{margin:clamp(28px,4vw,60px) 0 26px;gap:10px 25px;flex-wrap:wrap}
+    h1{font-size:clamp(36px,4vw,70px);font-weight:720;line-height:1.02;letter-spacing:-.035em}
+    .toggles{gap:26px}
+    .toggles>div{display:flex;gap:15px}
+    button{font:inherit;padding:10px 0;color:#4b574f;background:none;border:0;border-bottom:3px solid transparent;cursor:pointer}
+    button[aria-pressed=true]{color:#171d19;font-weight:725;border-bottom-color:#69a418}
+    section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,54px)}
+    .visual{border:1px solid #cfd2c8;display:block;width:100%;height:auto;aspect-ratio:1440/900;object-fit:contain;object-position:top;transition:box-shadow .3s}
+    body[data-size=mobile] .visual{width:min(100%,342px);aspect-ratio:390/844;margin:auto}
+    body[data-size=mobile] section{max-width:1010px;margin:auto}
+    a:hover img{box-shadow:0 9px 18px #29383c12}
+    .caption{padding-block:19px;gap:12px}
+    h2{font-size:clamp(26px,2.35vw,44px);letter-spacing:-.035em;font-weight:700;line-height:1}
+    .caption p{font-size:16px;margin-top:7px;color:#435044}
+    .link{color:white;background:#161f18;padding:13px 19px;gap:16px;font-weight:650;border-radius:4px;flex:none;transition:color .2s,background .2s}
+    a:hover .link{color:#161f18;background:#b7ec3e}
+    svg{height:18px;width:18px;fill:none;stroke:currentColor;stroke-width:1.8}
+    footer{margin-top:clamp(24px,4vw,72px);padding-top:19px;border-top:1px solid #c4cabe;gap:20px;font-size:14px;color:#465048}
+    footer strong{letter-spacing:.04em}
+    :focus-visible{outline:3px solid #165695;outline-offset:4px}
+    @media(max-width:1080px){.caption{align-items:start;flex-direction:column}.link{padding:10px 15px}}
+    @media(max-width:760px){body{padding-top:14px}.brand{font-size:18px}.brand img{width:40px;height:40px}header>span{display:none}.bar{margin:26px 0 20px}.toggles{width:100%;font-size:15px}.toggles>div{gap:11px}section{grid-template-columns:1fr}footer{flex-direction:column;align-items:start}.caption{padding-block:15px;display:grid;grid-template-columns:1fr auto;align-items:center}.caption p{font-size:14px}.link{font-size:15px;padding:11px 13px;gap:9px}}
+    @media(max-width:380px){.toggles{font-size:14px;gap:10px}.caption{display:flex;align-items:start}}
+    @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+  </style>
+</head>
+<body data-size="desktop">
+<header>
+  <div class="brand"><img src="../assets/logo.webp" alt="">Distribuidora CEA</div>
+  <span>Propuestas de diseño web</span>
+</header>
+<main>
+  <div class="bar">
+    <h1>Dos propuestas para CEA</h1>
+    <div class="toggles">
+      <div role="group" aria-label="Página de la vista previa">
+        <button data-page="inicio" aria-pressed="false">Inicio</button>
+        <button data-page="tienda" aria-pressed="true">Tienda</button>
+      </div>
+      <div role="group" aria-label="Tamaño de la vista previa">
+        <button data-size="desktop" aria-pressed="true">Escritorio</button>
+        <button data-size="mobile" aria-pressed="false">Celular</button>
+      </div>
+    </div>
+  </div>
+  <section aria-label="Bocetos navegables">
+    <a data-concept="brisa" href="../bocetos.html?diseno=brisa#tienda">
+      <img class="visual" src="vistas/brisa-desktop-tienda.png" alt="Vista previa de Brisa">
+      <div class="caption">
+        <div><h2>Brisa</h2><p>Compra por uso y catálogo en grilla.</p></div>
+        <span class="link">Probar Brisa <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M6 4h14v14"/></svg></span>
+      </div>
+    </a>
+    <a data-concept="pulso" href="../bocetos.html?diseno=pulso#tienda">
+      <img class="visual" src="vistas/pulso-desktop-tienda.png" alt="Vista previa de Pulso">
+      <div class="caption">
+        <div><h2>Pulso</h2><p>Precios en portada y catálogo en lista.</p></div>
+        <span class="link">Probar Pulso <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M6 4h14v14"/></svg></span>
+      </div>
+    </a>
+  </section>
+</main>
+<footer><span>Demostración con pago simulado. Puedes probar el carrito sin hacer una compra real.</span><strong>SERVIMAT</strong></footer>
+<script>
+  const controls = document.querySelector('.toggles')
+  controls.addEventListener('click', event => {
+    const control = event.target.closest('button')
+    if (!control) return
+    for (const button of control.parentElement.children) button.setAttribute('aria-pressed',button === control)
+    const page = controls.querySelector('[data-page][aria-pressed=true]').dataset.page
+    const size = controls.querySelector('[data-size][aria-pressed=true]').dataset.size
+    document.body.dataset.size = size
+    for (const link of document.querySelectorAll('a[data-concept]')) {
+      const name = link.dataset.concept
+      link.href = '../bocetos.html?diseno=' + name + '#' + page
+      link.querySelector('img').src = 'vistas/' + name + '-' + size + (page === 'tienda' ? '-tienda' : '') + '.png'
+    }
+  })
+</script>
+</body>
+</html>
